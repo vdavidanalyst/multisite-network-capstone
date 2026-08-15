@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.pkt.bak
+*.pka.bak
+~$*
+~$*.docx
