@@ -30,7 +30,7 @@ VLSM-subnetted from a single `/24` assignment (`10.1.1.0/24`), broken into right
 |---|---|
 | `Capstone_Project.pkt` | Final Packet Tracer network file |
 | `Subnet_Worksheet_Final.docx` | Full subnet allocation, device assignments, and OSPF/DHCP design notes |
-| `Project11_Capstone_Screenshots.docx` | Screenshot evidence for all 10 implementation checkpoints (routing table, DHCP relay, VLAN isolation, port security, wireless auth, Telnet, etc.) |
+| `Capstone_Project_Screenshots.docx` | Screenshot evidence for all 10 implementation checkpoints (routing table, DHCP relay, VLAN isolation, port security, wireless auth, Telnet, etc.) |
 
 ## Notable troubleshooting
 
